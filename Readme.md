@@ -33,13 +33,5 @@ We are always open to discussing new projects, collaborations, or technical cons
 
 ---
 
-## 📈 Connect With Us
-
-* **LinkedIn**: [Link to your LinkedIn Profile]
-* **GitHub**: [Link to your GitHub Profile]
-* **Professional Portfolio**: [Link to your Portfolio/Website]
-
----
-
 *Currently scaling Data Science solutions and staying ahead of industry trends with continuous professional development.*
 
